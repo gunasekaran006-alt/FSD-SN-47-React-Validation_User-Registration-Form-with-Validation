@@ -1,16 +1,52 @@
-# React + Vite
+# User Registration Form with React & Yup Validation
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A clean, responsive user registration form built using **React (Vite)**, **React Hooks (`useState`)**, and **Yup** schema validation. This project demonstrates client-side form validation best practices, including real-time error clearing, password strength checks, and confirm-password matching.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **Schema-Based Validation with Yup:** Structured, reusable validation rules for Name, Email, Password, and Confirm Password.
+- **Password Confirmation Check:** Uses `Yup.ref()` and `oneOf()` to ensure Password and Confirm Password match.
+- **All-at-Once Error Reporting:** Uses `{ abortEarly: false }` to display all field errors simultaneously on submission.
+- **Dynamic Error Clearing:** Clears individual field errors as soon as the user starts correcting the input.
+- **Clean Dark UI:** Responsive card layout built with modern CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** React.js (Vite)
+- **State Management:** React Hooks (`useState`)
+- **Validation Library:** Yup
+- **Styling:** CSS3
 
-## React Compiler
+## 📦 Installation & Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/gunasekaran006-alt/react-yup-registration-form.git](https://github.com/gunasekaran006-alt/react-yup-registration-form.git)
 
-## Expanding the Oxlint configuration
+   Navigate to the frontend directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Bash
+cd react-yup-registration-form/frontend
+Install dependencies:
+
+Bash
+npm install
+Start the development server:
+
+Bash
+npm run dev
+🧠 Key Concepts Practiced
+Managing multi-field form state with useState
+
+Asynchronous schema validation (async/await with try/catch)
+
+Mapping Yup ValidationError.inner to field-specific error messages
+
+Preventing default browser validation (noValidate) for custom UX
+
+👨‍💻 Author
+Gunasekaran S
+
+AI Enhanced Full Stack Developer
+
+GitHub: https://github.com/gunasekaran006-alt
+
+⭐ If you like this project, give it a star!
