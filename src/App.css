@@ -17,6 +17,8 @@ body {
 .form-wrapper {
   width: 100%;
   padding: 20px;
+  display: flex;
+  justify-content: center;
 }
 
 .registration-card {
